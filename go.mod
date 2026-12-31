@@ -1,6 +1,6 @@
 module gorm.io/rawsql
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/pingcap/tidb/pkg/parser v0.0.0-20240407083020-62d6f4737bfb
@@ -19,6 +19,6 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.26.0 // indirect
 	golang.org/x/exp v0.0.0-20240205201215-2c58cdc269a3 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
 )
